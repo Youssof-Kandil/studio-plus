@@ -1,0 +1,290 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulk End Screens &amp; Templates for YouTube Studio | Studio Plus</title>
+<meta name="description" content="Free extension for YouTube Studio. Copy one end screen to many videos at once, fill in uploads with templates, and find and replace text in descriptions.">
+<link rel="canonical" href="https://youssof-kandil.github.io/studio-plus/">
+<link rel="icon" type="image/png" href="assets/icon48.png">
+<meta name="theme-color" content="#5638c8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Studio Plus">
+<meta property="og:title" content="Add one end screen to all your YouTube videos">
+<meta property="og:description" content="Free extension for YouTube Studio: bulk end screens, upload templates, and find and replace across your descriptions.">
+<meta property="og:url" content="https://youssof-kandil.github.io/studio-plus/">
+<meta property="og:image" content="https://youssof-kandil.github.io/studio-plus/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Studio Plus: one end screen copied to many videos">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Studio Plus",
+  "description": "Browser extension that adds bulk end screens, upload templates and bulk editing to YouTube Studio.",
+  "applicationCategory": "BrowserApplication",
+  "installUrl": "https://chromewebstore.google.com/detail/ejcmdhkokakmdpddigomjidgphpecfoh",
+  "operatingSystem": "Windows, macOS, Linux, ChromeOS",
+  "url": "https://youssof-kandil.github.io/studio-plus/",
+  "image": "https://youssof-kandil.github.io/studio-plus/assets/logo.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#130f20);--soft:light-dark(#f3f0fd,#1d1731);--ink:light-dark(#191227,#f3f0fb);--muted:light-dark(#574f68,#b9b1cb);--line:light-dark(#dcd5f2,#3a3057);--violet:light-dark(#5638c8,#b8a9ff);--field:#5638c8;--sun:#ffd84a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,58px);font-weight:700}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:19px;line-height:1.25;letter-spacing:0;font-weight:650}
+p{margin:0;max-width:62ch}
+a{color:var(--violet);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.field{background:var(--field);color:#fff;color-scheme:light}
+.field a{color:#fff}
+.soft{background:var(--soft)}
+.lead{color:var(--muted);margin-top:14px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding-bottom:clamp(32px,5vw,64px)}
+nav a{color:#fff;text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;margin-right:auto}
+.brand img{border-radius:9px;box-shadow:0 0 0 1.5px #ffffff59}
+.hero{padding-top:18px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero .two{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.hero p{font-size:19px;margin-top:20px;color:#ece7ff}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:25px;background:var(--sun);color:#1d1333!important;font-weight:650;text-decoration:none;border:0;font-size:17px;font-family:inherit;cursor:pointer}
+.btn:hover{background:#ffe47f}
+.btn.alt{background:none;color:#fff!important;box-shadow:inset 0 0 0 2px #ffffff8c}
+.btn.alt:hover{background:#ffffff1f}
+.hero .fine{font-size:15px;margin-top:16px}
+/* demo */
+.demo{background:#fff;color:#191227;border-radius:18px;padding:clamp(14px,2vw,22px);box-shadow:0 18px 0 -6px #40289f}
+.demo svg{display:block;width:100%;border-radius:8px}
+.src{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px;align-items:center}
+.src b{display:block;font-size:18px;line-height:1.25}
+.src .btn{margin-top:14px;min-height:46px;padding:8px 18px;font-size:16px;background:#5638c8;color:#fff!important}
+.src .btn:hover{background:#442aa8}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid #dcd5f2;list-style:none}
+.vids li{position:relative}
+.vids .es{opacity:0;transition:opacity .25s;transition-delay:calc(var(--i)*70ms)}
+.on .es{opacity:1!important}
+.demo small{display:block;font-size:13px;color:#574f68;margin-top:12px}
+/* form + diff visuals */
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.4vw,26px)}
+.card dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 20px}
+.card dt,.card dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}
+.card dt{color:var(--muted)}
+.card dt:first-of-type,.card dd:first-of-type{border-top:0}
+.card dd{overflow-wrap:anywhere}
+code{font:15px/1.4 Consolas,ui-monospace,Menlo,monospace;background:var(--soft);padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}
+.diff p{overflow-wrap:anywhere;padding:10px 14px;border-radius:8px;margin-top:8px}
+.diff h3:not(:first-child){margin-top:22px}
+.del{background:light-dark(#fde7e6,#48201f);color:light-dark(#8f1a16,#ffc2bd)}
+.add{background:light-dark(#e2f4e7,#173c23);color:light-dark(#0c5a2a,#b0ebc0)}
+.list{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.list li{padding:20px 0;border-top:2px solid var(--line)}
+.list p{color:var(--muted);margin-top:6px;font-size:16px}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 60px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-4px;width:40px;height:40px;border-radius:50%;background:var(--field);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:19px;top:42px;bottom:10px;width:2px;background:var(--line)}
+.steps p{color:var(--muted);margin-top:4px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font-weight:650;font-size:18px}
+details p{padding-bottom:20px;color:var(--muted)}
+footer.band{padding-block:48px 40px}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 24px;padding:0;margin:36px 0 20px}
+footer li a{display:inline-block;padding:8px 0}
+footer .fine{font-size:14px;color:#ece7ff}
+@media(max-width:860px){.two,.hero .two{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.list{grid-template-columns:minmax(0,1fr)}nav a:not(.brand):not(.keep){display:none}.vids{grid-template-columns:repeat(2,minmax(0,1fr))}.src{grid-template-columns:minmax(0,1fr)}.card dl{grid-template-columns:minmax(0,1fr)}.card dt{padding-bottom:0}.card dd{border:0;padding-top:2px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="es">
+      <path d="M0 0h320v180H0z" fill="#140c2b" opacity=".2"/>
+      <circle cx="72" cy="90" r="33" fill="#ffd84a" stroke="#fff" stroke-width="4"/>
+      <path d="M72 75v30M57 90h30" stroke="#1d1333" stroke-width="6" stroke-linecap="round"/>
+      <g fill="#5638c8" stroke="#fff" stroke-width="4"><rect x="150" y="17" width="124" height="68" rx="5"/><rect x="150" y="96" width="124" height="68" rx="5"/></g>
+      <path d="M203 38v26l22-13zM203 117v26l22-13z" fill="#fff"/>
+    </g>
+  </defs>
+</svg>
+
+<header class="band field hero">
+  <div class="in">
+    <nav aria-label="Main">
+      <a class="brand" href="#top"><img src="assets/logo.png" width="38" height="38" alt="">Studio Plus</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#questions">Questions</a>
+      <a class="keep" href="privacy">Privacy</a>
+    </nav>
+    <div class="two" id="top">
+      <div>
+        <h1>Add one end screen to all your YouTube videos</h1>
+        <p>Studio Plus is a free extension that adds bulk end screens, upload templates and bulk editing to YouTube Studio.</p>
+        <div class="get">
+          <a class="btn" href="https://chromewebstore.google.com/detail/ejcmdhkokakmdpddigomjidgphpecfoh">Add to Chrome</a>
+          <a class="btn alt" href="https://www.youtube.com/watch?v=yY3BvXG-1hY">Watch the 30-second video</a>
+        </div>
+        <p class="fine">Free. No account to create, no tracking.</p>
+      </div>
+      <div class="demo on" id="demo">
+        <div class="src">
+          <svg viewBox="0 0 320 180" role="img" aria-label="A video with an end screen: a subscribe button and two suggested videos"><g id="srcart"></g><use href="#es"/></svg>
+          <div><b>Set it up once</b><span id="state" aria-live="polite">Copied to 6 videos</span><br><button class="btn" id="go" type="button">Undo</button></div>
+        </div>
+        <ul class="vids" id="vids" aria-label="Six more videos with the same end screen"></ul>
+        <small>Illustration. In YouTube Studio you see a preview of every video before anything is saved.</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="features">
+  <div class="in two">
+    <div>
+      <h2>Fill in an upload with one click</h2>
+      <p class="lead">Save a template once. In the upload window, Studio Plus suggests the best match for your file name and fills in the form.</p>
+      <p class="lead">Making a series? It finds the next episode number from your existing titles.</p>
+      <p class="lead">Templates never save or publish. You still press the button.</p>
+    </div>
+    <div class="card">
+      <dl>
+        <dt>Your file</dt><dd><code>boss fight.mp4</code></dd>
+        <dt>Template</dt><dd><code>{file} | My Game Ep {ep}</code></dd>
+        <dt>Title</dt><dd><b>boss fight | My Game Ep 13</b></dd>
+        <dt>Also filled in</dt><dd>Description, tags, playlists, audience, age restriction, paid promotion, altered content, language, category and game</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="in two">
+    <div class="card diff">
+      <h3>Camera review: is it worth it?</h3>
+      <p class="del"><del>Get 10% off: example.com/spring</del></p>
+      <p class="add">Get 10% off: example.com/winter</p>
+      <h3>My desk setup tour</h3>
+      <p class="del"><del>Get 10% off: example.com/spring</del></p>
+      <p class="add">Get 10% off: example.com/winter</p>
+    </div>
+    <div>
+      <h2>Change a link in every description</h2>
+      <p class="lead">Find and replace text in titles and descriptions, or add and remove tags, for the videos you select or your whole channel.</p>
+      <p class="lead">You see each change before it's saved and can untick any video. Undo puts the old text back.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Also inside YouTube Studio</h2>
+    <ul class="list">
+      <li><h3>Redirect Shorts to a video</h3><p>Set the same related video on many Shorts at once.</p></li>
+      <li><h3>Thumbnail and title preview</h3><p>See your video on Home, Search, Up next and a phone, and where a long title is cut off.</p></li>
+      <li><h3>Checklist before you publish</h3><p>A reminder of what's missing, such as tags, a playlist or an end screen.</p></li>
+      <li><h3>Compare two videos</h3><p>Views, click-through rate, watch time, retention and traffic sources at the same age.</p></li>
+      <li><h3>Outlier score</h3><p>A badge such as 2.4× shows which videos beat your typical one.</p></li>
+      <li><h3>Likes and dislikes column</h3><p>See the like ratio of every video on the Content page.</p></li>
+      <li><h3>Privacy mode</h3><p>Blur revenue, email addresses and unreleased videos before you stream or share your screen.</p></li>
+      <li><h3>Saved replies</h3><p>Fill in a comment reply with the viewer's name. You still press Reply.</p></li>
+      <li><h3>Video switcher</h3><p>Jump between videos, or copy the description and tags from an older one.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band soft" id="how">
+  <div class="in two" style="align-items:start">
+    <div>
+      <h2>How to add end screens to many videos at once</h2>
+      <p class="lead">You need one video that already has the end screen you want. Timing follows the end of each video, so different lengths are fine.</p>
+      <p class="lead">Shorts, videos under 25 seconds, and end screens that contain links are left alone.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Install Studio Plus</h3><p>Then open or reload YouTube Studio.</p></li>
+      <li><h3>Select your videos</h3><p>Go to Content and tick the videos you want to change.</p></li>
+      <li><h3>Click “End screens…”</h3><p>Pick the video whose end screen you want to copy.</p></li>
+      <li><h3>Check the preview and apply</h3><p>Videos that already have an end screen are skipped unless you say otherwise. Undo restores what was there before.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="questions">
+  <div class="in two" style="align-items:start">
+    <h2>Questions</h2>
+    <div>
+      <details open><summary>Is it free?</summary><p>Yes, every feature is free. If it saves you time, you can support it on <a href="https://ko-fi.com/youssofkandil">Ko-fi</a>.</p></details>
+      <details><summary>Can it see my channel or my password?</summary><p>It never sees your password. It works with your channel inside your own browser, using the YouTube session you're already signed in with, and talks only to YouTube. The developer can't see your data. The <a href="privacy">privacy policy</a> lists everything it reads and stores.</p></details>
+      <details><summary>Will it change my videos without asking?</summary><p>No. Templates only fill in the form, and bulk edits start only when you apply them. End screens and find and replace also show a preview first and can be undone.</p></details>
+      <details><summary>Does it work on a phone?</summary><p>No. It's an extension for desktop browsers and works on the YouTube Studio website, not in the mobile app.</p></details>
+      <details><summary>Something isn't working. What do I do?</summary><p>Reload YouTube Studio first. YouTube changes Studio from time to time, and that can break a feature. If it's still wrong, <a href="https://github.com/Youssof-Kandil/studio-plus/issues">report it here</a>.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band field">
+  <div class="in">
+    <h2>Stop opening every video</h2>
+    <div class="get"><a class="btn" href="https://chromewebstore.google.com/detail/ejcmdhkokakmdpddigomjidgphpecfoh">Add to Chrome</a></div>
+    <ul>
+      <li><a href="privacy">Privacy policy</a></li>
+      <li><a href="https://github.com/Youssof-Kandil/studio-plus/issues">Report a bug or suggest an idea</a></li>
+      <li><a href="https://ko-fi.com/youssofkandil">Support on Ko-fi</a></li>
+    </ul>
+    <p class="fine">Studio Plus is not affiliated with, endorsed by or sponsored by YouTube or Google LLC. YouTube is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const bg = c => `<path d="M0 0h320v180H0z" fill="${c}"/>`;
+  const art = [
+    // mountains
+    bg('#ffb27a') + '<circle cx="236" cy="62" r="26" fill="#fff0c9"/><path d="M0 150 90 48l62 72 44-46 124 90v16H0z" fill="#a8466a"/><path d="M90 48l62 72-34 10-20-26z" fill="#7f2f55"/><path d="M0 146q90-26 170 6t150-8v36H0z" fill="#55204a"/>',
+    // sea
+    bg('#a9e3ef') + '<path d="M0 104h320v76H0z" fill="#1b86a8"/><path d="M0 132q40-14 80 0t80 0 80 0 80 0v48H0z" fill="#0f6485"/><path d="M168 30v78h-62z" fill="#fff"/><path d="M176 44v64h42z" fill="#ffd9c2"/><path d="M96 114h132l-20 24h-90z" fill="#c8402f"/>',
+    // cooking
+    bg('#ffe08a') + '<path d="M0 128h320v52H0z" fill="#c9793a"/><path d="M214 88h92v14h-92z" fill="#3a2a2a"/><ellipse cx="140" cy="98" rx="88" ry="40" fill="#3a2a2a"/><ellipse cx="140" cy="92" rx="74" ry="30" fill="#55403d"/><path d="M92 92q10-24 44-20t52 14q8 20-30 26t-66-20z" fill="#fff"/><circle cx="138" cy="91" r="13" fill="#ffab1f"/>',
+    // city at night
+    bg('#2a2f78') + '<circle cx="62" cy="44" r="18" fill="#fbe9b0"/><path d="M0 98h44V66h42v50h32V40h50v70h34V78h52v26h30V60h36v120H0z" fill="#171a4c"/><path d="M128 54h10v10h-10zM148 54h10v10h-10zM128 78h10v10h-10zM54 80h10v10H54zM214 92h10v10h-10zM234 92h10v10h-10zM296 76h10v10h-10z" fill="#ffd86b"/>',
+    // desk
+    bg('#cfe8d5') + '<path d="M0 138h320v42H0z" fill="#8a5a3c"/><path d="M84 30h136v84H84z" fill="#25303a"/><path d="M92 38h120v68H92z" fill="#4fb6a5"/><path d="M142 114h20v18h26v6h-72v-6h26z" fill="#25303a"/><path d="M252 104h32v34h-32z" fill="#e6604a"/><path d="M268 104q-26-20-14-46 18 14 14 46 2-34 24-40 4 26-24 40z" fill="#2f7a4c"/>',
+    // bike road
+    bg('#8fd0ff') + '<path d="M0 96q80-34 160-6t160-14v104H0z" fill="#5fae57"/><path d="M146 92h20l84 88H70z" fill="#4a4f5c"/><path d="M154 104h5l2 14h-9zM151 130h11l3 20h-17zM146 162h21l3 18h-27z" fill="#fff"/><path d="M36 62h10v44H36z" fill="#6c4a34"/><circle cx="41" cy="54" r="24" fill="#2f7a4c"/>',
+    // game
+    bg('#6a3fb0') + '<path d="M0 140h320v40H0z" fill="#2c1857"/><path d="M190 96h88v16h-88zM40 72h70v16H40z" fill="#f28a3b"/><path d="M70 40h16v16H70zM212 64h16v16h-16zM240 64h16v16h-16z" fill="#ffd84a"/><path d="M134 92h36v48h-36z" fill="#58d5c0"/><path d="M142 102h7v9h-7zM156 102h7v9h-7z" fill="#17324a"/>'
+  ];
+  const len = ['8:12', '14:05', '3:47', '21:30', '10:02', '6:18'];
+  document.getElementById('srcart').innerHTML = art[0];
+  document.getElementById('vids').innerHTML = len.map((t, i) =>
+    `<li style="--i:${i}"><svg viewBox="0 0 320 180" role="img" aria-label="Video ${i + 1}, ${t} long">${art[i + 1]}<use class="es" href="#es"/><rect x="${304 - t.length * 13}" y="146" width="${t.length * 13 + 8}" height="27" rx="4" fill="#0f0a1f"/><text x="${308 - t.length * 6.5}" y="166" text-anchor="middle" font-size="20" font-weight="600" fill="#fff" font-family="Segoe UI,Roboto,Arial,sans-serif">${t}</text></svg></li>`).join('');
+  const demo = document.getElementById('demo'), go = document.getElementById('go'), state = document.getElementById('state');
+  go.onclick = () => {
+    const on = demo.classList.toggle('on');
+    go.textContent = on ? 'Undo' : 'Copy to 6 videos';
+    state.textContent = on ? 'Copied to 6 videos' : 'Six videos without one';
+  };
+}
+</script>
+</body>
+</html>

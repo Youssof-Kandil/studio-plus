@@ -1,7 +1,8 @@
 # Studio Plus
 
-Studio Plus is a Chrome extension that adds upload templates, video comparison, bulk edits and more to YouTube Studio.
+Studio Plus is a Chrome extension that adds bulk end screens, upload templates, bulk edits and more to YouTube Studio.
 
+- **[Add to Chrome](https://chromewebstore.google.com/detail/ejcmdhkokakmdpddigomjidgphpecfoh)**
 - **[Privacy policy](https://youssof-kandil.github.io/studio-plus/privacy)**
 - **[Report a bug or suggest an idea](https://github.com/Youssof-Kandil/studio-plus/issues)**
 
